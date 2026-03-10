@@ -1,0 +1,38 @@
+{
+    "name": "psc-acme/parser-order",
+    "description": "Package parser-order for psc-acme organization",
+    "type": "project",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Philipp Scheit",
+            "email": "p.scheit@packagist.com"
+        }
+    ],
+    "autoload": {
+        "psr-4": {
+            "PscAcme\\ParserOrder\\": "src/"
+        }
+    },
+    "require": {
+        "php": ">=8.3",
+        "illuminate/support": "^11.0",
+        "spatie/laravel-permission": "^6.0",
+        "doctrine/dbal": "^4.0",
+        "firebase/php-jwt": "^6.0"
+    },
+    "require-dev": {
+        "rector/rector": "^1.0"
+    },
+    "minimum-stability": "stable",
+    "config": {
+        "secure-http": false
+    },
+    "repositories": {
+        "private-packagist": {
+            "type": "composer",
+            "url": "http://repo.packagist.com.lo/psc-acme/"
+        },
+        "packagist.org": false
+    }
+}
